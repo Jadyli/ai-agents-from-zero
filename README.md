@@ -17,12 +17,12 @@
 ![Language](https://img.shields.io/badge/language-Chinese-2ea44f?style=flat)
 ![Stars](https://img.shields.io/github/stars/didilili/ai-agents-from-zero?logo=github&style=flat)
 [![GitHub](https://img.shields.io/badge/GitHub-Project-181717?logo=github&logoColor=white)](https://github.com/didilili/ai-agents-from-zero/)
-[![Read Online](https://img.shields.io/badge/在线阅读-点击访问-blue?logo=bookstack)](https://didilili.github.io/ai-agents-from-zero/#/)
+[![Read Online](https://img.shields.io/badge/在线阅读-点击访问-blue?logo=bookstack)](https://jadyli.github.io/ai-agents-from-zero/#/)
 
 [快速开始](#quick-start) • [教程大纲](教程目录大纲.md) • [更新日志](教程更新日志.md) • [在线题库](https://github.com/didilili/mianstack) • [加入社群](#community)
 
   <p>
-    <a href="https://didilili.github.io/ai-agents-from-zero/#/">📚 在线阅读</a>
+    <a href="https://jadyli.github.io/ai-agents-from-zero/#/">📚 在线阅读</a>
   </p>
 
 </div>
@@ -114,9 +114,15 @@
 
 ## 📚 教程大纲（节选）
 
-完整导航见 **[教程目录大纲](教程目录大纲.md)** 与 [在线文档](https://didilili.github.io/ai-agents-from-zero/#/)。
+完整导航见 **[教程目录大纲](教程目录大纲.md)** 与 [在线文档](https://jadyli.github.io/ai-agents-from-zero/#/)。
 
 > 这份大纲不是固定目录。后续将伴随 AI 技术栈继续演进，新的核心知识点、新框架和新项目实践会继续并入这条路线中。
+
+### 00 基础知识
+
+- [0-1 函数与梯度](0-1-函数与梯度.md)
+- [0-2 向量与语言预测](0-2-向量与语言预测.md)
+- [0-3 序列模型与智能体](0-3-序列模型与智能体.md)
 
 ### 01 大模型基础能力构建
 
@@ -193,7 +199,7 @@
 
 ## 🚀 快速开始
 
-结合 [在线文档](https://didilili.github.io/ai-agents-from-zero/#/) 一起学习。想马上跑通一个案例？按下面几步即可。更详细的环境说明、API 申请、常见报错处理见 [新手入门与常见问题](新手入门与常见问题.md)。
+结合 [在线文档](https://jadyli.github.io/ai-agents-from-zero/#/) 一起学习。想马上跑通一个案例？按下面几步即可。更详细的环境说明、API 申请、常见报错处理见 [新手入门与常见问题](新手入门与常见问题.md)。
 
 1. **克隆仓库并进入项目目录**
 
